@@ -1,0 +1,13 @@
+{
+  "name": "vless-ws-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VLESS over WebSocket, zero dependency, for free PaaS (Render/Railway/Koyeb)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
